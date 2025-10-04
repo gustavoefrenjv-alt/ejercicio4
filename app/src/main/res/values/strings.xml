@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">TSDMH_7S21_252_HCA_P1E4</string>
+    <string name="p1t1">Paso de parametros entre actividades</string>
+    <string name="p1bl1">Ingresa tu nombre</string>
+    <string name="p1h1">Aqqui tu nombre</string>
+    <string name="p1btn1">Saludar</string>
+    <string name="p2t1">Pantalla de saludo</string>
+</resources>
